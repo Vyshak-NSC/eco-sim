@@ -1,0 +1,20 @@
+{
+    "id": "sense",
+    "name": "Sense",
+    "category": "trait",
+    "implementation": "sense",
+    "passive" : true,
+    "starter" : false,
+    
+    "slot" : null,
+    "max_strength" : null,
+    "blueprint" : null,
+    "start_strength" :2,
+    "loss_threshold" : null,
+    "requires" : [],
+    "adds_inputs" : [
+        "fuel_here",
+        "mineral_here"
+    ],
+    "adds_actions" : []
+}

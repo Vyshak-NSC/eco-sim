@@ -1,0 +1,22 @@
+{
+    "id": "move",
+    "category": "trait",
+    "name": "Move",
+    "implementation": "move",
+    "passive" : false,
+    "starter" : true,
+    
+    "slot" : null,
+    "max_strength" : null,
+    "blueprint" : null,
+    "start_strength" :2,
+    "loss_threshold" : null,
+    "requires" : [],
+    "adds_inputs" : [],
+    "adds_actions" : [
+        {"name": "up",    "cost": 0.5},
+        {"name": "down",  "cost": 0.5},
+        {"name": "left",  "cost": 0.5},
+        {"name": "right", "cost": 0.5}
+    ]
+}

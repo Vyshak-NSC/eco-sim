@@ -82,23 +82,39 @@
 # # print("Entity 2 Link:", ent2.link)
 
 
-from src.world_config.world import World
-from src.manager import Manager
+# from src.world_config.world import World
+# from src.manager import Manager
+# from src.entities.entity import Entity
+
+# world = World(size=5, seed=42)
+# manager = Manager(world)
+
+# e1 = Entity(1, 0)
+# e2 = Entity(1, 1)
+# e3 = Entity(1, 2)
+
+# manager.register_entity(e1)
+# manager.register_entity(e2)
+# manager.register_entity(e3)
+
+# print("Initial grid:")
+# print(world.grid)
+# manager.tick()
+# print("Final")
+# print(world.grid)
+
+from src.records.record_manager import RecordManager
 from src.entities.entity import Entity
 
-world = World(size=5, seed=42)
-manager = Manager(world)
+records = RecordManager()
+records.load_records()
 
-e1 = Entity(1, 0)
-e2 = Entity(1, 1)
-e3 = Entity(1, 2)
+entity = Entity(5, 5)
 
-manager.register_entity(e1)
-manager.register_entity(e2)
-manager.register_entity(e3)
+for trait_id in ["absorb", "digest", "move", "sense"]:
+    trait = records.create_trait(trait_id)
+    entity.add_trait(trait)
 
-print("Initial grid:")
-print(world.grid)
-manager.tick()
-print("Final")
-print(world.grid)
+print(entity.traits)
+print(entity.has_trait("absorb"))
+print(entity.has_trait("move"))

@@ -1,5 +1,4 @@
 from src.entities.link import Link
-from src.entities.actions import Action, DIRECTIONS
 
 class Manager:
     def __init__(self, world):
@@ -29,33 +28,12 @@ class Manager:
         
         return True
 
-    def try_move(self, entity_id, direction):
-        entity = self.entities.get(entity_id)
-        if entity is None or not entity.is_alive():
-            return False
-        
-        if direction == (0,0):
-            return True
-        
-        dx, dy = direction
-        nx, ny = entity.x + dx, entity.y + dy
-        
-        if not self.world.in_bounds(nx, ny):
-            return False
-        
-        if not self.world.is_free(nx, ny):
-            return False
-
-        self.world.move_occupant(entity.x, entity.y, nx, ny)
-        entity.x, entity.y = nx, ny
-        return True
-    
     def tick(self):
         self.current_tick += 1
         
         for entity in self.entities.values():
             if not entity.is_alive():
                 continue
-            entity.
+            # entity.
                 
         self.world.regenerate()

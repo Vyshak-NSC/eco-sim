@@ -1,0 +1,19 @@
+{
+    "id": "absorb",
+    "name": "Absorb",
+    "category": "trait",
+    "implementation": "absorb",
+    "passive" : true,
+    "starter" : false,
+    
+    "slot" : null,
+    "max_strength" : null,
+    "blueprint" : null,
+    "start_strength" :2,
+    "loss_threshold" : null,
+    "requires" : [],
+    "adds_inputs" : [],
+    "adds_actions" : [
+        {"absorb":0.2}
+    ]
+}
